@@ -8,7 +8,11 @@ A complete imitation-learning pipeline on a low-cost SO-ARM101 robot arm, runnin
 
 <!-- Add the phone video here: drag the .mp4 into the GitHub editor, or link it, e.g. [Watch the full run](YOUR_LINK) -->
 
-Robot's own cameras during a policy run (left: overview camera, right: wrist camera): [media/policy_rollout_robot_cameras.mp4](media/policy_rollout_robot_cameras.mp4)
+Robot's own cameras during a policy run (left: overview camera, right: wrist camera):
+
+![Policy run seen by the robot's two cameras](media/policy_rollout_robot_cameras.gif)
+
+[Full quality video](media/policy_rollout_robot_cameras.mp4)
 
 ## Hardware
 
