@@ -1,0 +1,15 @@
+# environments, outputs and secrets: never commit these
+.venv/
+__pycache__/
+*.pyc
+outputs/
+*.log
+.env
+*token*
+*.safetensors
+*.pt
+*.ckpt
+# large raw media: keep short clips in media/, link long videos instead
+*.MOV
+*.mov
+raw_media/
